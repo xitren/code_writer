@@ -1,3 +1,19 @@
+# Build dirs
+build/
+out/
+.cache/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+
+# IDE
+.vscode/
+.idea/
+
 # Prerequisites
 *.d
 

@@ -1,0 +1,18 @@
+{
+  "name": "code_writer (Alpine)",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspaces/code_writer",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cmake-tools",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ]
+    }
+  },
+  "postCreateCommand": "cmake --preset clang-debug && cmake --build --preset clang-debug",
+  "remoteUser": "root"
+}
+
